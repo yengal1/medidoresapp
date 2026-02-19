@@ -31,7 +31,7 @@ Una interfaz moderna y reactiva construida con **Flutter**.
 | Componente | Tecnología |
 | :--- | :--- |
 | **Frontend** | Flutter, Dart, Provider |
-| **Backend** | Visual Studio, [Tu Lenguaje de Backend] |
+| **Backend** | Visual Studio, python |
 | **Base de Datos** | MySQL |
 | **Control de Versiones** | Git / GitHub |
 
