@@ -35,6 +35,12 @@ Una interfaz moderna y reactiva construida con **Flutter**.
 | **Base de Datos** | MySQL |
 | **Control de Versiones** | Git / GitHub |
 
+### 🌐 Conectividad y Pruebas (Networking)
+Para las pruebas de integración entre el Frontend (Flutter) y el Backend (VS/MySQL), se implementó un túnel seguro mediante **ngrok**. Esto permite:
+* Exponer el API local de Visual Studio a una URL pública segura (HTTPS).
+* Realizar pruebas de consumo de servicios desde dispositivos físicos fuera de la red local.
+* Simular latencia de red real para optimizar el rendimiento de la aplicación.
+
 ---
 
 ## ⚙️ Configuración e Instalación
@@ -43,3 +49,4 @@ Una interfaz moderna y reactiva construida con **Flutter**.
 2. **Clonar el repositorio:**
    ```bash
    git clone [https://github.com/yengal1/medidoresapp.git](https://github.com/yengal1/medidoresapp.git)
+
